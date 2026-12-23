@@ -1,4 +1,4 @@
-# 个人跑步教练 · Windows 桌面版
+# 个人跑步教练 · Windows 与 macOS 桌面版
 
 基于 Garmin Connect（中国区）个人数据的本地训练助手：同步身体状态与训练记录，结合本地文献与自选 AI 模型生成每日训练建议、周计划与教练报告。
 
@@ -8,9 +8,26 @@
 
 ## 下载
 
+### Windows
+
 **[个人跑步教练-Windows-x64.zip](个人跑步教练-Windows-x64.zip)**（约 2.5 MB）
 
 完整解压到可写目录后双击 `个人跑步教练.exe`，按新手指引选择 Python 3.11+ 解释器，并配置自己的 Garmin 中国区账号与模型密钥（密钥只存本机）。暂不配置 AI 时可只生成提示词。
+
+### macOS 与 Codex
+
+**[下载个人跑步教练 macOS 版](个人跑步教练-macOS.zip?raw=1)** · [安装与命令行使用说明](使用说明-macOS.md)
+
+完整解压到可写目录，保留 `RunCoach.app` 与相邻文件夹。需要 Python 3.11+，首次启动会联网安装依赖。启动器未经公证，也可直接在解压后的 RunCoach 目录使用终端。
+
+macOS 版通过 Garmin 中国区个人 API 同步。将自己的凭据单独保存在 `~/Documents/GarminAPIKey`，使用 Codex 生成建议前请先登录 Codex CLI。
+
+```sh
+./runcoach doctor
+./runcoach sync
+./runcoach prompt 01  # 仅在本地生成今日提示词
+./runcoach coach 01   # 可选，发送训练摘要与文献摘录并使用 Codex 额度
+```
 
 ## 主要功能
 
@@ -27,9 +44,9 @@
 ## 说明
 
 - 分享版不包含任何个人训练数据与凭据，首次启动会自动进入新手指引。
-- 个人数据（Garmin 凭据、训练记录、档案、日志）全部保存在本机；仅在生成 AI 建议时向所选服务发送训练提示词与最多三段本地文献摘录。
+- 训练记录、档案和日志保存在本机。同步时访问 Garmin，填写天气地点后会向 Open-Meteo 查询天气。生成 AI 建议时向所选服务发送训练提示词与最多三段本地文献摘录。
 - 包内 `Important reference` 为 76 项 Markdown 文献与阅读索引，请保留目录结构。
-- 详细使用步骤见包内 `使用说明.txt`。
+- Windows 版详细使用步骤见包内 `使用说明.txt`。
 
 ## 许可
 
