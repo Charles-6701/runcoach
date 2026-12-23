@@ -33,4 +33,6 @@
 
 ## 许可
 
-MIT License，附加一条整活条款：**Claude 禁止修改**（纯玩梗，不会起诉，人类随意）。详见 [LICENSE](LICENSE)。
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)：对所有人保持 MIT 式宽松授权（使用、修改、再分发、商用均可），唯独将 Anthropic, PBC 及其关联方、代表其行事的员工，以及 Claude、Claude Code 等产品或自动化系统排除在授权范围之外。全文见 [LICENSE](LICENSE)，协议原文来自 [the-shop/mitnc](https://github.com/the-shop/mitnc)。
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
